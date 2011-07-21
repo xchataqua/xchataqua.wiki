@@ -1,0 +1,10 @@
+This is copy of mac appstore description for XChat Azure.
+If you change this page, please notice to [youknowone] to update description.
+
+====
+
+XChat is an IRC chat program, especially popular in Linux world. It allows you to join multiple IRC channels (chat rooms) at the same time, talk publicly, private one-on-one conversations etc. Even file transfers are possible.
+
+X-Chat Azure is MacOSX native front-end of XChat. You can experience its amazing features on Mac-Native user interface.
+
+We support 41+ locales and xchat 2.8 core features
