@@ -1,0 +1,18 @@
+You can localize 'XChat for Aqua' for your locale for lesser than a hour if xchat already supports your locale.
+
+You should be familier to run script on shell to work easily.
+
+Go to aqua/tools/localization
+This is basic directory for localization.
+
+# copy 'strings/en.strings' (or any other one you feel easy) to 'strings/(locale).strings'
+#* '(locale)' should be your locale. see 'po' directory if you feel hard to choose a locale.
+# edit right side of 'strings/(locale).strings' file. there are just about 120 lines.
+# run scripts 001_blah... to 00n_blah.. (all). 000 is not required to this work (and make some error)
+# rebuild project with xcode
+
+you have your localized version of xchat aqua now!
+if you found unlocalized message, you need not to contribute this project - xchat-aqua - but to xchat. your unlocalized massage are belong to xchat and updated by script automatically.
+XChat Aqua depend of most of localized message to original xchat project.
+
+Finally, send your localization to us please, for other users who want your locale. ;)
