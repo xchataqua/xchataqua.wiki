@@ -1,2 +1,3 @@
 * [[AppstoreDescription]]
 * [[HowToBuild]]
+* [[HowToLocalize]]
