@@ -7,10 +7,14 @@ This page introduce how to build X-Chat Azure.
 #** cd xchataqua
 #** git submodule update --init
 # Prebuild
-#* Select 'Prebuild' target and run it to build SGPallete and localizations. (Release configuration is recmmended for SGPallete)
+#* Select 'Prebuild' target and run it to generate Localizations
 # Build XChat Aqua/Azure
 #* Select 'X-Chat Aqua' or 'XChat Azure' by needs
-#* Try to build. You will meet an alert box about plugin first time. Select SGPallete for it. (probably in build/Release)
+# Enable Growl (Optional)
+#* Open terminal in xchataqua project directory
+#* Type next on command line:
+#** sudo xcodebuild -project XChatAqua.xcodeproj -target GrowlGNTPClient
+#* You need 'sudo' at first running. It installs gem packages.
 
 **NOTE**: For some reason, some peoples' machines aren't generating build_number.h and BuildNumber.xcconfig, which are both necessary for a successful build. In the meantime, do:
 # cd <PROJECT_DIRECTORY>
