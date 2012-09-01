@@ -9,6 +9,7 @@ This page introduce how to build X-Chat Azure.
 (Note: for those git-challenged folks like me (challinan) this project's git tree contains references to external projects, which are actually separate projects.  The git submodule update --init command clones these additional projects in preparation for the build steps.  These additional projects (submodules) consist of Mac/Growl, Mac/Plugins/ruby, Mac/ShortcurRecorder, Resources/theme/Solarized, glib and most importantly xchat itself.)
 # Prebuild
 #* Select 'Prebuild' target and run it to generate Localizations
+(Note: on Mountain Lion/Xcode 4.4.1, there is absolutely no indication of anything happening when you select Prebuild and "Build for Running".  However, you can see the activity by opening the Log Navigator and double-clicking on the Build Prebild which should have a spinning wheel, indicating build activity.)
 # Build XChat Aqua/Azure
 #* Select 'X-Chat Aqua' or 'XChat Azure' by needs
 # Enable Growl (Optional)
