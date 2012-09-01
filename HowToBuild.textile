@@ -15,7 +15,7 @@ This page introduce how to build X-Chat Azure.
 # Enable Growl (Optional)
 #* Open terminal in xchataqua project directory
 #* Type next on command line:
-#** sudo xcodebuild -project XChatAqua.xcodeproj -target GrowlGNTPClient
+#** sudo xcodebuild -project XChatAqua.xcodeproj -target 'Growl XPCService'
 #* You need 'sudo' at first running. It installs gem packages.
 
 **NOTE**: For some reason, some peoples' machines aren't generating build_number.h and BuildNumber.xcconfig, which are both necessary for a successful build. In the meantime, do:
