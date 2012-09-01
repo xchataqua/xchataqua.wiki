@@ -35,3 +35,4 @@ On Terminal.app do:
 **NOTE**: Because Xcode4 ignore target setting about build directory in default, Prebuild may be failed. 
 # open File -> Project Settings...
 # Select 'Build Location' as 'Place build products in locations specified by targets'
+(Note: in Xcode 4.4.1/ML, this setting is found under Xcode->Preferences, select the "Locations" tab, then click "Advanced".  Select Legacy - Use target settings)
