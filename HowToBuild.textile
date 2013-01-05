@@ -5,9 +5,15 @@ This page introduce how to build X-Chat Azure.
 #* Type next on command line:
 #** git clone git://github.com/xchataqua/xchataqua.git
 #** cd xchataqua
-#** git submodule update --init
+#** git submodule update --init --recursive
 (Note: for those git-challenged folks like me (challinan) this project's git tree contains references to external projects, which are actually separate projects.  The git submodule update --init command clones these additional projects in preparation for the build steps.  These additional projects (submodules) consist of Mac/Growl, Mac/Plugins/ruby, Mac/ShortcurRecorder, Resources/theme/Solarized, glib and most importantly xchat itself.)
+#** sudo gem install cocoapods && pod setup # (if you never used cocoapods before)
+#** pod install
+#** open XChatAqua.xcworkspace 
 # Prebuild
+#* open File -> Project Settings...
+#* Select 'Build Location' as 'Place build products in locations specified by targets'
+#* (Note: in Xcode 4.4.1/ML, this setting is found under Xcode->Preferences, select the "Locations" tab, then click "Advanced".  Select Legacy - Use target settings)
 #* Select 'Prebuild' target and run it to generate Localizations
 (Note: on Mountain Lion/Xcode 4.4.1, there is absolutely no indication of anything happening when you select Prebuild and "Build for Running".  However, you can see the activity by opening the Log Navigator and double-clicking on the Build Prebild which should have a spinning wheel, indicating build activity.)
 # Build XChat Aqua/Azure
@@ -32,7 +38,3 @@ On Terminal.app do:
 (which will probably return something like __/usr/local/git/bin/__git - note the directory-path)
 # defaults write ~/.MacOSX/environment PATH "/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin:/usr/X11/bin:/opt/local/bin:__/usr/local/git/bin__"
 
-**NOTE**: Because Xcode4 ignore target setting about build directory in default, Prebuild may be failed. 
-# open File -> Project Settings...
-# Select 'Build Location' as 'Place build products in locations specified by targets'
-(Note: in Xcode 4.4.1/ML, this setting is found under Xcode->Preferences, select the "Locations" tab, then click "Advanced".  Select Legacy - Use target settings)
