@@ -1,16 +1,16 @@
-This page introduce how to build X-Chat Azure.
+This page introduces how to build X-Chat Azure.
 
 # Download source code.
 #* You need a git client to make clone of source code.
 #* Type next on command line:
-#** git clone git://github.com/xchataqua/xchataqua.git
-#** cd xchataqua
-#** git submodule update --init --recursive  # also possible at cloning stage: git clone --recursive git://github.com/xchataqua/xchataqua.git
-(Note: for those git-challenged folks like me (challinan) this project's git tree contains references to external projects, which are actually separate projects.  The git submodule update --init command clones these additional projects in preparation for the build steps.  These additional projects (submodules) consist of Mac/Growl, Mac/Plugins/ruby, Mac/ShortcurRecorder, Resources/theme/Solarized, glib and most importantly xchat itself.)
-#** xchat/plugins/perl/generate_header
-#** sudo gem install cocoapods && pod setup # (if you never used cocoapods before)
-#** pod install
-#** open XChatAqua.xcworkspace 
+#** @git clone git://github.com/xchataqua/xchataqua.git@
+#** @cd xchataqua@
+#** @git submodule update --init --recursive@ (also possible at cloning stage: @git clone --recursive git://github.com/xchataqua/xchataqua.git@)
+(Note: for those git-challenged folks like me (challinan) this project's git tree contains references to external projects, which are actually separate projects.  The @git submodule update --init@ command clones these additional projects in preparation for the build steps.  These additional projects (submodules) consist of Mac/Growl, Mac/Plugins/ruby, Mac/ShortcurRecorder, Resources/theme/Solarized, glib and most importantly xchat itself.)
+#** @xchat/plugins/perl/generate_header@
+#** @sudo gem install cocoapods && pod setup@ (if you never used cocoapods before)
+#** @pod install@
+#** @open XChatAqua.xcworkspace@ 
 # Prebuild
 #* open File -> Project Settings...
 #* Select 'Build Location' as 'Place build products in locations specified by targets'
@@ -22,20 +22,20 @@ This page introduce how to build X-Chat Azure.
 # Enable Growl (Optional)
 #* Open terminal in xchataqua project directory
 #* Type next on command line:
-#** sudo xcodebuild -project XChatAqua.xcodeproj -target 'Growl XPCService'
-#* You need 'sudo' at first running. It installs gem packages.
+#** @sudo xcodebuild -project XChatAqua.xcodeproj -target 'Growl XPCService'@
+#* You need @sudo@ at first running. It installs gem packages.
 
 **NOTE**: For some reason, some peoples' machines aren't generating build_number.h and BuildNumber.xcconfig, which are both necessary for a successful build. In the meantime, do:
-# cd <PROJECT_DIRECTORY>
-# tools/gen_buildnum_h.pl build_number.h BuildNumber.xcconfig
+# @cd <PROJECT_DIRECTORY>@
+# @tools/gen_buildnum_h.pl build_number.h BuildNumber.xcconfig@
 **AGAIN**: Oh... For some reason, you fail to generate files again. Try this once more:
-# cd <PROJECT_DIRECTORY>
-# git fetch --tags
-# tools/gen_buildnum_h.pl build_number.h BuildNumber.xcconfig
+# @cd <PROJECT_DIRECTORY>@
+# @git fetch --tags@
+# @tools/gen_buildnum_h.pl build_number.h BuildNumber.xcconfig@
 
-Another solution can be to modify the PATH Variable located in ~/.MacOSX/environment.plist (see example below)
+Another solution can be to modify the @PATH@ Variable located in ~/.MacOSX/environment.plist (see example below)
 On Terminal.app do:
-# which git 
+# @which git@ 
 (which will probably return something like __/usr/local/git/bin/__git - note the directory-path)
-# defaults write ~/.MacOSX/environment PATH "/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin:/usr/X11/bin:/opt/local/bin:__/usr/local/git/bin__"
+# @defaults write ~/.MacOSX/environment PATH "/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/bin:/usr/X11/bin:/opt/local/bin:__/usr/local/git/bin__"@
 
